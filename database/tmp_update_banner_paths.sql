@@ -1,0 +1,12 @@
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nam1.jpg' WHERE danhmuc_id = 1 AND thu_tu = 1;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nam2.jpg' WHERE danhmuc_id = 1 AND thu_tu = 2;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nam3.jpg' WHERE danhmuc_id = 1 AND thu_tu = 3;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nam4.jpg' WHERE danhmuc_id = 1 AND thu_tu = 4;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nam5.jpg' WHERE danhmuc_id = 1 AND thu_tu = 5;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nam6.jpg' WHERE danhmuc_id = 1 AND thu_tu = 6;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nu1.jpg' WHERE danhmuc_id = 2 AND thu_tu = 1;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nu2.jpg' WHERE danhmuc_id = 2 AND thu_tu = 2;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nu3.jpg' WHERE danhmuc_id = 2 AND thu_tu = 3;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nu4.jpg' WHERE danhmuc_id = 2 AND thu_tu = 4;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nu5.jpg' WHERE danhmuc_id = 2 AND thu_tu = 5;
+UPDATE danhmuc_banner SET hinh_anh = 'img/banner/banner-sanpham/banner-nu6.jpg' WHERE danhmuc_id = 2 AND thu_tu = 6;
